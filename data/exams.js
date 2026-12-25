@@ -1,0 +1,208 @@
+/* 4 Review (Unit 1–12) & 4 Đề Thi Tổng Hợp (GK1: 20 câu, CK1: 25 câu, GK2: 20 câu, CK2: 25 câu) */
+window.TA6_REVIEWS = [
+  {
+    id: "review1",
+    term: 1,
+    title: "Review 1: Tổng Ôn Unit 1 – 3",
+    units: [1, 2, 3],
+    svg: "u1_schoolyard",
+    phonicsSummary: "U1: /ɑː/ vs /ʌ/ (smart – study) | U2: âm cuối /s/ vs /z/ (lamps – rooms) | U3: /b/ vs /p/ (big – play).",
+    grammarSummary: "Hiện tại đơn & trạng từ tần suất (play/do/have/study) • Sở hữu cách 's & 7 giới từ nơi chốn • Hiện tại tiếp diễn (am/is/are + V-ing) & miêu tả ngoại hình/tính cách.",
+    vocabHighlights: ["school bag", "calculator", "compass", "stilt house", "wardrobe", "fridge", "confident", "creative", "hard-working", "curly hair"],
+    examId: "gk1",
+    tips: [
+      "Nhớ vị trí trạng từ tần suất: ĐỨNG SAU To Be (is never late), ĐỨNG TRƯỚC động từ thường (always plays).",
+      "Phân biệt ngoại hình bằng have/has (has short hair) vs am/is/are (is tall and sporty).",
+      "Kiểm tra kỹ 'next to' và 'in front of' không bị thiếu giới từ.",
+      "Đừng nhầm Hiện tại đơn (thói quen) với Hiện tại tiếp diễn (now, Look!, Listen!)."
+    ]
+  },
+  {
+    id: "review2",
+    term: 1,
+    title: "Review 2: Tổng Ôn Unit 4 – 6",
+    units: [4, 5, 6],
+    svg: "u5_halong_bay",
+    phonicsSummary: "U4: /ɪ/ vs /iː/ (live – leave) | U5: /t/ vs /d/ (tent – island) | U6: /s/ vs /ʃ/ (spring – shopping, special).",
+    grammarSummary: "So sánh hơn (-er / more + adj + than; good→better, bad→worse) • Danh từ đếm được/không đếm được & must/mustn't • should/shouldn't & some/any.",
+    vocabHighlights: ["neighbourhood", "railway station", "convenient", "island", "compass", "suncream", "luggage", "apricot blossom", "lucky money", "decorate"],
+    examId: "ck1",
+    tips: [
+      "Không bao giờ ghép cả 'more' và '-er' (chỉ viết 'narrower' hoặc 'more modern').",
+      "suncream, luggage, water, furniture đều là danh từ KHÔNG đếm được (dùng much / a little).",
+      "Sau must/mustn't và should/shouldn't luôn là động từ nguyên mẫu không 'to'.",
+      "Câu mời 'Would you like...?' luôn dùng SOME, còn câu phủ định/hỏi thường dùng ANY!"
+    ]
+  },
+  {
+    id: "review3",
+    term: 2,
+    title: "Review 3: Tổng Ôn Unit 7 – 9",
+    units: [7, 8, 9],
+    svg: "u8_gold_medal",
+    phonicsSummary: "U7: /θ/ vs /ð/ (think – there) | U8: /e/ vs /æ/ (chess – match) | U9: /əʊ/ vs /aʊ/ (postcard – tower).",
+    grammarSummary: "Wh-questions & liên từ and / but / so • Quá khứ đơn (V2/V-ed, didn't + V) & câu mệnh lệnh • Tính từ sở hữu (my/your...) vs Đại từ sở hữu (mine/yours...) & câu cảm thán What!",
+    vocabHighlights: ["documentary", "remote control", "educational", "badminton", "karate", "goggles", "champion", "landmark", "postcard", "floating market"],
+    examId: "gk2",
+    tips: [
+      "Không dùng cả 'Because' và 'so' trong cùng 1 câu ghép!",
+      "Sau Did / didn't luôn trả động từ về nguyên mẫu V1 (Did you win?).",
+      "Phân biệt nhanh: play football, do karate, go cycling.",
+      "Tính từ sở hữu + Danh từ (my bike); Đại từ sở hữu đứng một mình (mine)."
+    ]
+  },
+  {
+    id: "review4",
+    term: 2,
+    title: "Review 4: Tổng Ôn Unit 10 – 12",
+    units: [10, 11, 12],
+    svg: "u12_rescue_robot",
+    phonicsSummary: "U10: Trọng âm từ 2 âm tiết (ˈrobot vs proˈtect, hoˈtel) | U11: Nhịp điệu câu (nhấn từ nội dung) | U12: Xuống giọng ↘ trong câu kể.",
+    grammarSummary: "Tương lai đơn (will / won't) & might • Mạo từ a / an / the & Câu điều kiện loại 1 (If + HTĐ, will + V) • So sánh nhất tính từ ngắn (the + adj-est).",
+    vocabHighlights: ["solar energy", "wireless TV", "appliance", "skyscraper", "reduce", "reuse", "recycle", "reusable bag", "rescue robot", "guard", "height", "weight"],
+    examId: "ck2",
+    tips: [
+      "Danh từ/tính từ 2 âm tiết thường nhấn âm 1; động từ nhấn âm 2 (ngoại lệ: hotel → âm 2).",
+      "Trong câu điều kiện loại 1, TUYỆT ĐỐI không đặt 'will' ở vế có 'If'!",
+      "Lưu ý mạo từ theo cách PHÁT ÂM: an hour (/aʊ/), a uniform (/j/), a useful tip (/j/).",
+      "So sánh nhất không bao giờ được quên chữ 'THE' (the strongest, the heaviest, the best)."
+    ]
+  }
+];
+
+window.TA6_EXAMS = [
+  {
+    id: "gk1",
+    term: 1,
+    code: "GK1",
+    title: "Đề Giữa Học Kỳ 1 (Unit 1 – 3)",
+    subtitle: "20 câu chuẩn cấu trúc • Đầy đủ Phát âm, Từ vựng, Ngữ pháp, Giao tiếp, Đọc hiểu, Viết",
+    durationMin: 25,
+    svg: "u1_schoolyard",
+    questions: [
+      { id: "gk1_1", skill: "Phát âm", q: "Chọn từ có phần gạch chân phát âm khác:", opts: ["sm<u>a</u>rt", "<u>a</u>rt", "cl<u>a</u>ssmate", "st<u>u</u>dy"], ans: 3, explain: "study đọc /ʌ/; ba từ còn lại đọc /ɑː/." },
+      { id: "gk1_2", skill: "Phát âm", q: "Chọn từ có âm cuối -s phát âm là /z/:", opts: ["lamp<u>s</u>", "flat<u>s</u>", "room<u>s</u>", "sink<u>s</u>"], ans: 2, explain: "rooms tận cùng âm hữu thanh /m/ → đuôi /z/." },
+      { id: "gk1_3", skill: "Phát âm", q: "Chọn từ bắt đầu bằng âm bật hơi /p/:", opts: ["<u>b</u>est", "<u>p</u>lan", "<u>b</u>ig", "<u>b</u>and"], ans: 1, explain: "plan bắt đầu bằng /p/." },
+      { id: "gk1_4", skill: "Từ vựng", q: "Minh always ______ judo with his friends on Saturdays.", opts: ["plays", "has", "does", "rides"], ans: 2, explain: "Võ thuật đi với 'do' → 'does judo'." },
+      { id: "gk1_5", skill: "Từ vựng", q: "You can keep cold juice and fresh fruit in the ______.", opts: ["wardrobe", "fridge", "hall", "poster"], ans: 1, explain: "Tủ lạnh = fridge." },
+      { id: "gk1_6", skill: "Từ vựng", q: "He loves drawing robots and inventing new games. He is ______.", opts: ["shy", "creative", "boring", "lazy"], ans: 1, explain: "Sáng tạo = creative." },
+      { id: "gk1_7", skill: "Từ vựng", q: "My cousin lives in a ______ built on strong wooden legs.", opts: ["flat", "stilt house", "villa", "hall"], ans: 1, explain: "Nhà sàn = stilt house." },
+      { id: "gk1_8", skill: "Ngữ pháp", q: "Phong ______ late for morning assembly.", opts: ["never is", "is never", "be never", "never be"], ans: 1, explain: "Trạng từ tần suất đứng SAU động từ To Be (is never)." },
+      { id: "gk1_9", skill: "Ngữ pháp", q: "______ your new school have a robotics lab?", opts: ["Do", "Does", "Is", "Are"], ans: 1, explain: "'your new school' số ít + động từ thường 'have' → Does." },
+      { id: "gk1_10", skill: "Ngữ pháp", q: "That blue bike is ______. It is super fast!", opts: ["Nam", "Nams", "Nam's", "Nam is"], ans: 2, explain: "Sở hữu cách: Nam's." },
+      { id: "gk1_11", skill: "Ngữ pháp", q: "The green lamp is ______ the desk, next to the laptop.", opts: ["on", "under", "between", "behind of"], ans: 0, explain: "Đặt trên mặt bàn → 'on the desk'." },
+      { id: "gk1_12", skill: "Ngữ pháp", q: "Look! The boys ______ football in the schoolyard right now.", opts: ["play", "plays", "are playing", "is playing"], ans: 2, explain: "Dấu hiệu 'Look!' + 'right now' → Hiện tại tiếp diễn 'are playing'." },
+      { id: "gk1_13", skill: "Ngữ pháp", q: "My teammate ______ short black hair and wears cool glasses.", opts: ["is", "are", "has", "have"], ans: 2, explain: "Miêu tả tóc/mắt dùng 'have/has' → 'has'." },
+      { id: "gk1_14", skill: "Giao tiếp", q: "Khoa: 'Can I borrow your compass?' — Duy: '______'", opts: ["Yes, I do.", "Sure. Here you are!", "In the bedroom.", "On Friday."], ans: 1, explain: "Cho mượn đồ lịch sự: 'Sure. Here you are!'." },
+      { id: "gk1_15", skill: "Giao tiếp", q: "Ben: 'What is your best friend like?' — Bao: '______'", opts: ["He has short hair.", "He is kind and confident.", "He lives in a flat.", "He plays chess."], ans: 1, explain: "'What is ... like?' hỏi tính cách." },
+      { id: "gk1_16", skill: "Đọc hiểu", passage: "Hi! I'm Huy. My house is next to a green park. There are four rooms in my house. Right now, my brother is playing the guitar in the living room, and I am tidying my bedroom. My desk is between the bed and the wardrobe.", q: "Where is Huy's house?", opts: ["Behind a school", "Next to a green park", "On a mountain", "In a flat"], ans: 1, explain: "'My house is next to a green park.'" },
+      { id: "gk1_17", skill: "Đọc hiểu", passage: "Hi! I'm Huy. My house is next to a green park. There are four rooms in my house. Right now, my brother is playing the guitar in the living room, and I am tidying my bedroom. My desk is between the bed and the wardrobe.", q: "What is Huy's brother doing right now?", opts: ["Sleeping", "Playing the guitar", "Riding a bike", "Doing judo"], ans: 1, explain: "'my brother is playing the guitar in the living room'." },
+      { id: "gk1_18", skill: "Đọc hiểu", passage: "Hi! I'm Huy. My house is next to a green park. There are four rooms in my house. Right now, my brother is playing the guitar in the living room, and I am tidying my bedroom. My desk is between the bed and the wardrobe.", q: "Where is Huy's desk?", opts: ["Under the bed", "In the kitchen", "Between the bed and the wardrobe", "In front of the TV"], ans: 2, explain: "'My desk is between the bed and the wardrobe.'" },
+      { id: "gk1_19", skill: "Viết", q: "Chọn câu sắp xếp đúng nhất:", opts: ["Does play he football on Sundays?", "Does he play football on Sundays?", "Does he plays football on Sundays?", "He does play football on Sundays?"], ans: 1, explain: "Does + S + V nguyên mẫu + ...?" },
+      { id: "gk1_20", skill: "Viết", q: "Chọn câu đúng ngữ pháp:", opts: ["She isn't wear glasses today.", "She not wearing glasses today.", "She isn't wearing glasses today.", "She doesn't wearing glasses today."], ans: 2, explain: "Phủ định HTTD: S + isn't + V-ing." }
+    ]
+  },
+  {
+    id: "ck1",
+    term: 1,
+    code: "CK1",
+    title: "Đề Cuối Học Kỳ 1 (Unit 1 – 6)",
+    subtitle: "25 câu tổng hợp cả Học kỳ 1 • Thời gian 35 phút",
+    durationMin: 35,
+    svg: "u6_tet_fireworks",
+    questions: [
+      { id: "ck1_1", skill: "Phát âm", q: "Chọn từ có phần gạch chân phát âm khác:", opts: ["b<u>i</u>g", "l<u>i</u>ve", "c<u>i</u>ty", "p<u>ea</u>ceful"], ans: 3, explain: "peaceful chứa âm /iː/ dài; ba từ kia chứa âm /ɪ/ ngắn." },
+      { id: "ck1_2", skill: "Phát âm", q: "Chọn từ có âm 's' câm:", opts: ["i<u>s</u>land", "<u>s</u>pring", "<u>s</u>ofa", "de<u>s</u>ert"], ans: 0, explain: "island /ˈaɪlənd/ có chữ s câm." },
+      { id: "ck1_3", skill: "Phát âm", q: "Chọn từ bắt đầu bằng âm /ʃ/:", opts: ["<u>s</u>weet", "<u>sh</u>opping", "<u>s</u>tay", "<u>s</u>pecial"], ans: 1, explain: "shopping bắt đầu bằng /ʃ/." },
+      { id: "ck1_4", skill: "Từ vựng", q: "Bring your ______ so you can find the way in the forest.", opts: ["suncream", "compass", "pillow", "calendar"], ans: 1, explain: "La bàn = compass." },
+      { id: "ck1_5", skill: "Từ vựng", q: "People in southern Viet Nam decorate homes with yellow ______ at Tet.", opts: ["apricot blossoms", "calculators", "uniforms", "backpacks"], ans: 0, explain: "Hoa mai vàng miền Nam = apricot blossoms." },
+      { id: "ck1_6", skill: "Từ vựng", q: "Main Street is very ______ during rush hour.", opts: ["peaceful", "quiet", "crowded", "empty"], ans: 2, explain: "Đông đúc giờ cao điểm = crowded." },
+      { id: "ck1_7", skill: "Từ vựng", q: "At night inside the cave, turn on your ______.", opts: ["torch", "luggage", "sofa", "rubber"], ans: 0, explain: "Đèn pin = torch." },
+      { id: "ck1_8", skill: "Từ vựng", q: "You hang your shirts and school uniform in the ______.", opts: ["cupboard", "wardrobe", "fridge", "sink"], ans: 1, explain: "Tủ quần áo = wardrobe." },
+      { id: "ck1_9", skill: "Ngữ pháp", q: "Listen! The students ______ a New Year song in the hall.", opts: ["sing", "sings", "are singing", "is singing"], ans: 2, explain: "'Listen!' → HTTD số nhiều 'are singing'." },
+      { id: "ck1_10", skill: "Ngữ pháp", q: "This park is ______ than the old one.", opts: ["big", "biger", "bigger", "more big"], ans: 2, explain: "big → bigger (gấp đôi chữ g)." },
+      { id: "ck1_11", skill: "Ngữ pháp", q: "Living near a railway station is ______ than living in the suburb.", opts: ["noisier", "more noisy", "noisy", "noisiest"], ans: 0, explain: "noisy (tận cùng -y) → noisier." },
+      { id: "ck1_12", skill: "Ngữ pháp", q: "Living next to school is ______ than travelling far by bus.", opts: ["convenienter", "more convenient", "most convenient", "good"], ans: 1, explain: "Tính từ dài → more convenient." },
+      { id: "ck1_13", skill: "Ngữ pháp", q: "How ______ luggage are you bringing for the weekend?", opts: ["many", "much", "a few", "any"], ans: 1, explain: "'luggage' không đếm được → How much." },
+      { id: "ck1_14", skill: "Ngữ pháp", q: "Visitors ______ litter in Ha Long Bay!", opts: ["must", "mustn't", "should", "do"], ans: 1, explain: "Nghiêm cấm xả rác → mustn't." },
+      { id: "ck1_15", skill: "Ngữ pháp", q: "Children ______ wish their grandparents health and happiness at Tet.", opts: ["should", "shouldn't", "mustn't", "aren't"], ans: 0, explain: "Lời khuyên tốt đẹp → should." },
+      { id: "ck1_16", skill: "Ngữ pháp", q: "We don't have ______ fireworks at home.", opts: ["some", "any", "a", "an"], ans: 1, explain: "Câu phủ định → any." },
+      { id: "ck1_17", skill: "Ngữ pháp", q: "Would you like ______ banh chung?", opts: ["any", "some", "many", "a few"], ans: 1, explain: "Lời mời 'Would you like...?' → some." },
+      { id: "ck1_18", skill: "Giao tiếp", q: "Tourist: 'Excuse me, where is the square?' — Nam: '______'", opts: ["Go straight and turn right.", "Yes, I like Tet.", "It is bigger.", "Some water, please."], ans: 0, explain: "Câu trả lời chỉ đường rõ ràng." },
+      { id: "ck1_19", skill: "Giao tiếp", q: "Minh: 'Happy New Year!' — Khoa: '______'", opts: ["I'm ten.", "Same to you! Happy New Year!", "Under the table.", "At 7 p.m."], ans: 1, explain: "Đáp lại lời chúc Tết." },
+      { id: "ck1_20", skill: "Đọc hiểu", passage: "Every January or February, Vietnamese families celebrate Tet. Before Tet, they clean their houses and buy peach or apricot blossoms. Kids wear new clothes, greet relatives politely, and receive red envelopes with lucky money. Many families travel to natural wonders like Ha Long Bay or Phong Nha Cave during the holiday.", q: "When do families celebrate Tet?", opts: ["In July or August", "In January or February", "In October", "Every week"], ans: 1, explain: "'Every January or February'." },
+      { id: "ck1_21", skill: "Đọc hiểu", passage: "Every January or February, Vietnamese families celebrate Tet. Before Tet, they clean their houses and buy peach or apricot blossoms. Kids wear new clothes, greet relatives politely, and receive red envelopes with lucky money. Many families travel to natural wonders like Ha Long Bay or Phong Nha Cave during the holiday.", q: "What do kids receive in red envelopes?", opts: ["Compasses", "Lucky money", "Plasters", "Scissors"], ans: 1, explain: "'receive red envelopes with lucky money'." },
+      { id: "ck1_22", skill: "Đọc hiểu", passage: "Every January or February, Vietnamese families celebrate Tet. Before Tet, they clean their houses and buy peach or apricot blossoms. Kids wear new clothes, greet relatives politely, and receive red envelopes with lucky money. Many families travel to natural wonders like Ha Long Bay or Phong Nha Cave during the holiday.", q: "Where do many families travel during Tet?", opts: ["Only to deserts", "To natural wonders like Ha Long Bay or Phong Nha Cave", "To other planets", "Nowhere"], ans: 1, explain: "Hạ Long hoặc động Phong Nha." },
+      { id: "ck1_23", skill: "Viết", q: "Chọn câu viết đúng:", opts: ["You must to wear a life jacket.", "You must wear a life jacket.", "You musts wear a life jacket.", "You must wearing a life jacket."], ans: 1, explain: "Sau must dùng V nguyên mẫu không 'to'." },
+      { id: "ck1_24", skill: "Viết", q: "Chọn câu có nghĩa giống: 'The old road is narrower than the new road.'", opts: ["The new road is wider than the old road.", "The new road is smaller.", "The old road is bigger.", "Both roads are narrow."], ans: 0, explain: "Đường cũ hẹp hơn = Đường mới rộng hơn (wider than)." },
+      { id: "ck1_25", skill: "Viết", q: "Tìm lỗi sai: 'How many water do we need for camping?'", opts: ["How", "many", "need", "camping"], ans: 1, explain: "'water' không đếm được → đổi 'many' thành 'much'." }
+    ]
+  },
+  {
+    id: "gk2",
+    term: 2,
+    code: "GK2",
+    title: "Đề Giữa Học Kỳ 2 (Unit 7 – 9)",
+    subtitle: "20 câu trọng tâm • Thời gian 25 phút",
+    durationMin: 25,
+    svg: "u9_eiffel_tower",
+    questions: [
+      { id: "gk2_1", skill: "Phát âm", q: "Chọn từ bắt đầu bằng âm /θ/:", opts: ["<u>th</u>ere", "<u>th</u>ink", "<u>th</u>is", "<u>th</u>ey"], ans: 1, explain: "think đọc /θ/; ba từ kia đọc /ð/." },
+      { id: "gk2_2", skill: "Phát âm", q: "Chọn từ chứa âm /æ/:", opts: ["ch<u>e</u>ss", "d<u>e</u>sk", "m<u>a</u>tch", "t<u>e</u>nnis"], ans: 2, explain: "match đọc /æ/." },
+      { id: "gk2_3", skill: "Phát âm", q: "Chọn từ có âm gạch chân khác loại:", opts: ["p<u>o</u>stcard", "b<u>oa</u>t", "c<u>o</u>ld", "t<u>ow</u>er"], ans: 3, explain: "tower đọc /aʊ/; ba từ kia đọc /əʊ/." },
+      { id: "gk2_4", skill: "Từ vựng", q: "Pass me the ______ so I can change to Channel 5!", opts: ["racket", "remote control", "helmet", "goggles"], ans: 1, explain: "Điều khiển từ xa = remote control." },
+      { id: "gk2_5", skill: "Từ vựng", q: "Always wear ______ when you swim to protect your eyes.", opts: ["goggles", "postcards", "stalls", "cartoons"], ans: 0, explain: "Kính bơi = goggles." },
+      { id: "gk2_6", skill: "Từ vựng", q: "Sydney Opera House is a world-famous ______.", opts: ["landmark", "comedy", "character", "match"], ans: 0, explain: "Địa danh nổi tiếng = landmark." },
+      { id: "gk2_7", skill: "Từ vựng", q: "My brother goes ______ along the lake every Sunday.", opts: ["karate", "badminton", "cycling", "chess"], ans: 2, explain: "'goes' đi với hoạt động -ing (cycling)." },
+      { id: "gk2_8", skill: "Ngữ pháp", q: "______ do you watch wildlife documentaries? — Twice a week.", opts: ["Who", "Where", "How often", "What time"], ans: 2, explain: "Hỏi tần suất → How often." },
+      { id: "gk2_9", skill: "Ngữ pháp", q: "I finished my homework early, ______ I watched the match.", opts: ["but", "so", "or", "because"], ans: 1, explain: "Kết quả → so." },
+      { id: "gk2_10", skill: "Ngữ pháp", q: "The cartoon is funny, ______ it ends too late.", opts: ["and", "so", "but", "when"], ans: 2, explain: "Ý trái ngược → but." },
+      { id: "gk2_11", skill: "Ngữ pháp", q: "Our class ______ the chess trophy yesterday!", opts: ["win", "won", "wins", "winning"], ans: 1, explain: "'yesterday' → QKĐ của win là won." },
+      { id: "gk2_12", skill: "Ngữ pháp", q: "Did you ______ swimming last weekend?", opts: ["go", "went", "gone", "going"], ans: 0, explain: "Sau 'Did' luôn dùng V nguyên mẫu 'go'." },
+      { id: "gk2_13", skill: "Ngữ pháp", q: "______ forget to warm up before the race!", opts: ["Not", "No", "Don't", "Didn't"], ans: 2, explain: "Mệnh lệnh phủ định: Don't + V." },
+      { id: "gk2_14", skill: "Ngữ pháp", q: "This isn't my postcard. ______ is from Tokyo!", opts: ["My", "Mine", "Me", "I"], ans: 1, explain: "Đứng một mình thay 'my postcard' → Mine." },
+      { id: "gk2_15", skill: "Giao tiếp", q: "An: 'I won the gold medal in karate!' — Khoa: '______'", opts: ["Congratulations!", "Better luck next time.", "Turn left.", "It's rainy."], ans: 0, explain: "Chúc mừng bạn thắng giải." },
+      { id: "gk2_16", skill: "Đọc hiểu", passage: "Last summer, Minh visited London with his parents. It was cool and rainy, but he loved the city. On Monday, they saw Big Ben and rode a red bus. On Tuesday, Minh watched a football match on TV and sent a postcard to his best friend in Ha Noi.", q: "What was the weather like in London?", opts: ["Hot and sunny", "Cool and rainy", "Snowy", "Stormy"], ans: 1, explain: "'It was cool and rainy'." },
+      { id: "gk2_17", skill: "Đọc hiểu", passage: "Last summer, Minh visited London with his parents. It was cool and rainy, but he loved the city. On Monday, they saw Big Ben and rode a red bus. On Tuesday, Minh watched a football match on TV and sent a postcard to his best friend in Ha Noi.", q: "What landmark did they see on Monday?", opts: ["Eiffel Tower", "Sydney Opera House", "Big Ben", "Fansipan"], ans: 2, explain: "'they saw Big Ben'." },
+      { id: "gk2_18", skill: "Đọc hiểu", passage: "Last summer, Minh visited London with his parents. It was cool and rainy, but he loved the city. On Monday, they saw Big Ben and rode a red bus. On Tuesday, Minh watched a football match on TV and sent a postcard to his best friend in Ha Noi.", q: "Who did Minh send a postcard to?", opts: ["His coach", "His best friend in Ha Noi", "A reporter", "His uncle"], ans: 1, explain: "'sent a postcard to his best friend in Ha Noi'." },
+      { id: "gk2_19", skill: "Viết", q: "Chọn câu cảm thán đúng:", opts: ["What exciting city!", "What an exciting city!", "What a exciting city!", "How an exciting city!"], ans: 1, explain: "'exciting' bắt đầu bằng nguyên âm → 'What an exciting city!'." },
+      { id: "gk2_20", skill: "Viết", q: "Chọn câu đúng ngữ pháp:", opts: ["Because it rained, so we stayed home.", "It rained, so we stayed home.", "It rained, but we stayed home.", "It rained, because we stayed home."], ans: 1, explain: "Không dùng đồng thời 'Because' và 'so'." }
+    ]
+  },
+  {
+    id: "ck2",
+    term: 2,
+    code: "CK2",
+    title: "Đề Cuối Học Kỳ 2 (Unit 7 – 12)",
+    subtitle: "25 câu tổng hợp về đích lớp 6 • Thời gian 35 phút",
+    durationMin: 35,
+    svg: "u12_space_robot",
+    questions: [
+      { id: "ck2_1", skill: "Phát âm", q: "Chọn từ có trọng âm rơi vào âm tiết thứ 2:", opts: ["ˈrobot", "ˈsolar", "hoˈtel", "ˈcottage"], ans: 2, explain: "hotel nhấn âm 2 /həʊˈtel/." },
+      { id: "ck2_2", skill: "Phát âm", q: "Chọn từ có chữ 'w' câm:", opts: ["<u>w</u>ater", "<u>w</u>rap", "<u>w</u>eight", "<u>w</u>eather"], ans: 1, explain: "wrap đọc /ræp/ (chữ w câm)." },
+      { id: "ck2_3", skill: "Phát âm", q: "Trong câu kể 'Robots are very helpful.', giọng cuối câu nên:", opts: ["Lên giọng cao", "Xuống giọng nhẹ ↘", "Kéo dài thật to", "Ngắt giữa từ"], ans: 1, explain: "Câu kể hạ giọng nhẹ ở cuối." },
+      { id: "ck2_4", skill: "Từ vựng", q: "Solar panels on the roof collect clean ______ from the sun.", opts: ["rubbish", "electricity", "traffic", "news"], ans: 1, explain: "Tạo điện sạch = electricity." },
+      { id: "ck2_5", skill: "Từ vựng", q: "To help the Earth, bring a ______ bag when shopping.", opts: ["plastic", "reusable", "broken", "heavy"], ans: 1, explain: "Túi dùng lại = reusable bag." },
+      { id: "ck2_6", skill: "Từ vựng", q: "A ______ saves people after earthquakes.", opts: ["rescue robot", "wireless TV", "game show", "postcard"], ans: 0, explain: "Robot cứu hộ = rescue robot." },
+      { id: "ck2_7", skill: "Từ vựng", q: "The ______ of this tall robot is two metres.", opts: ["weight", "height", "speed", "channel"], ans: 1, explain: "Đơn vị mét → chiều cao (height)." },
+      { id: "ck2_8", skill: "Từ vựng", q: "My uncle's dog can ______ the house at night.", opts: ["guard", "iron", "swap", "litter"], ans: 0, explain: "Canh gác = guard." },
+      { id: "ck2_9", skill: "Ngữ pháp", q: "Did Minh ______ the swimming competition last week?", opts: ["win", "won", "wins", "winning"], ans: 0, explain: "Sau 'Did' → V nguyên mẫu 'win'." },
+      { id: "ck2_10", skill: "Ngữ pháp", q: "That blue backpack isn't hers. It is ______.", opts: ["we", "our", "ours", "us"], ans: 2, explain: "Đại từ sở hữu đứng một mình = ours." },
+      { id: "ck2_11", skill: "Ngữ pháp", q: "In 2050, smart houses ______ 100% solar energy.", opts: ["use", "used", "will use", "using"], ans: 2, explain: "Dự đoán tương lai → will use." },
+      { id: "ck2_12", skill: "Ngữ pháp", q: "We are not sure, so we ______ live under the ocean one day.", opts: ["might", "did", "was", "does"], ans: 0, explain: "Khả năng chưa chắc chắn → might." },
+      { id: "ck2_13", skill: "Ngữ pháp", q: "Look at ______ Earth from space! It looks bright blue.", opts: ["a", "an", "the", "any"], ans: 2, explain: "Duy nhất → the Earth." },
+      { id: "ck2_14", skill: "Ngữ pháp", q: "It is ______ useful green tip for Grade 6 students.", opts: ["a", "an", "the", "many"], ans: 0, explain: "'useful' bắt đầu bằng phụ âm /j/ → a." },
+      { id: "ck2_15", skill: "Ngữ pháp", q: "If we ______ more trees, the air will be cleaner.", opts: ["plant", "plants", "will plant", "planted"], ans: 0, explain: "Vế IF câu ĐK1 chia Hiện tại đơn → plant." },
+      { id: "ck2_16", skill: "Ngữ pháp", q: "The yard will be messy if students ______ rubbish everywhere.", opts: ["drop", "will drop", "dropped", "dropping"], ans: 0, explain: "Vế IF đảo ra sau vẫn chia HTĐ → drop." },
+      { id: "ck2_17", skill: "Ngữ pháp", q: "Bolt is the ______ robot in our science club.", opts: ["smart", "smarter", "smartest", "most smart"], ans: 2, explain: "So sánh nhất tính từ ngắn → the smartest." },
+      { id: "ck2_18", skill: "Ngữ pháp", q: "Atlas is ______ machine of all four robots.", opts: ["heavy", "heavier", "the heaviest", "most heavy"], ans: 2, explain: "heavy → the heaviest." },
+      { id: "ck2_19", skill: "Giao tiếp", q: "Duy: 'If we recycle cans, we'll save energy!' — Khoa: '______'", opts: ["I agree! That's a great idea.", "At 7 a.m.", "Yesterday.", "It's rainy."], ans: 0, explain: "Đồng ý hào hứng với ý tưởng xanh." },
+      { id: "ck2_20", skill: "Đọc hiểu", passage: "In 2055, eco-houses will be everywhere. They will use solar energy and collect rainwater for gardens. Each house might have a home robot to cook, clean, and remind kids to recycle plastic bottles. If people build greener cities and smarter robots, the Earth will be cleaner and healthier than today!", q: "What two things will 2055 eco-houses use or collect?", opts: ["Coal and smoke", "Solar energy and rainwater", "Old plastic and gas", "Snow and ice"], ans: 1, explain: "'use solar energy and collect rainwater'." },
+      { id: "ck2_21", skill: "Đọc hiểu", passage: "In 2055, eco-houses will be everywhere. They will use solar energy and collect rainwater for gardens. Each house might have a home robot to cook, clean, and remind kids to recycle plastic bottles. If people build greener cities and smarter robots, the Earth will be cleaner and healthier than today!", q: "What might remind kids to recycle?", opts: ["A home robot", "A smart TV", "A bike", "A dog"], ans: 0, explain: "'a home robot to ... remind kids to recycle'." },
+      { id: "ck2_22", skill: "Đọc hiểu", passage: "In 2055, eco-houses will be everywhere. They will use solar energy and collect rainwater for gardens. Each house might have a home robot to cook, clean, and remind kids to recycle plastic bottles. If people build greener cities and smarter robots, the Earth will be cleaner and healthier than today!", q: "What happens if people build greener cities and smarter robots?", opts: ["More pollution", "The Earth will be cleaner and healthier", "No gardens", "Darker skies"], ans: 1, explain: "'the Earth will be cleaner and healthier than today!'." },
+      { id: "ck2_23", skill: "Viết", q: "Tìm lỗi sai: 'If it will rain tomorrow, we will stay inside.'", opts: ["If", "will rain", "tomorrow", "will stay"], ans: 1, explain: "Vế IF không dùng will → sửa thành 'rains'." },
+      { id: "ck2_24", skill: "Viết", q: "Chọn câu so sánh nhất đúng:", opts: ["This is the best robot of all.", "This is best robot of all.", "This is the goodest robot of all.", "This is the better robot of all."], ans: 0, explain: "good → the best (không quên 'the')." },
+      { id: "ck2_25", skill: "Viết", q: "Chọn câu tương lai đúng:", opts: ["Robots will to help us.", "Robots might help us.", "Robots will helps us.", "Robots might helping us."], ans: 1, explain: "Sau will / might là V nguyên mẫu không 'to'." }
+    ]
+  }
+];

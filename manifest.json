@@ -1,0 +1,27 @@
+{
+  "name": "Tiếng Anh 6 — Chiến Binh Khám Phá",
+  "short_name": "Tiếng Anh 6",
+  "description": "Ứng dụng học Tiếng Anh lớp 6 Global Success Tập 1 & Tập 2 — 12 Unit, 4 Review, 4 Đề thi, Pháo hoa & Tiếng vỗ tay Offline-First.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F6F0",
+  "theme_color": "#182F46",
+  "lang": "vi",
+  "categories": ["education", "kids"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
